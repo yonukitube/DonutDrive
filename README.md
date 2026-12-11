@@ -59,6 +59,7 @@ After installing DonutDrive, open your Python application and create a new Pytho
 
 Use this code:
 
+```python
 # Start Kivy first
 from kivy.app import App
 
@@ -67,6 +68,7 @@ from donutdrive.game import DonutApp
 
 # Run the game
 DonutApp().run()
+```
 
 Run the Python file from your application's graphical editor.
 
